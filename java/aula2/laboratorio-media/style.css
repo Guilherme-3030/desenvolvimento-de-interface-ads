@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f1f6; margin: 0; padding: 24px; color: #292333; }
+main { max-width: 620px; margin: 16px auto; }
+header { margin-bottom: 20px; }
+h1 { color: #43054e; margin: 0 0 10px; font-size: 28px; }
+h2 { color: #43054e; font-size: 21px; margin-top: 0; }
+section, .painel { background: white; padding: 24px; margin-bottom: 18px; border-radius: 10px; box-shadow: 0 3px 10px #00000012; }
+label { display: block; margin-top: 12px; }
+input { width: 100%; padding: 10px; margin-top: 6px; border: 1px solid #aaa; border-radius: 5px; font-size: 16px; }
+button { width: 100%; margin-top: 16px; padding: 12px; background: #662c92; color: white; border: 0; border-radius: 6px; cursor: pointer; font-size: 16px; }
+button:hover { background: #43054e; }
+.saida { margin-top: 16px; padding: 14px; background: #f3f4f6; border-radius: 6px; white-space: pre-line; line-height: 1.5; overflow-wrap: anywhere; }
+.saida p { margin: 4px 0; }
+small { color: #62596a; }
+a { color: #662c92; }
+nav a { display: block; margin: 12px 0; }

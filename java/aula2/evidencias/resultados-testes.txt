@@ -1,0 +1,29 @@
+Testes automatizados executados em Chromium.
+As imagens são capturas reais das páginas após a interação.
+
+OK | Idade 17 | Menor de idade. Falta 1 ano para completar 18.
+OK | Idade 18 | Maior de idade.
+OK | Idade 0 | Menor de idade. Faltam 18 anos para completar 18.
+OK | Idade -2 | Idade inválida.
+OK | Idade 18.5 | Idade inválida.
+OK | Idade  | Informe a idade.
+OK | Idade 120 | Maior de idade.
+OK | Idade 121 | Idade inválida.
+OK | Média 8, 7, 9 | Média 8.00 — Aprovado
+OK | Média 6, 6, 6 | Média 6.00 — Aprovado
+OK | Média 5, 5, 5 | Média 5.00 — Recuperação
+OK | Média 0, 0, 0 | Média 0.00 — Recuperação
+OK | Média 12, 8, 9 | Erro: Nota 1 fora da faixa de 0 a 10.
+OK | Média 8, , 9 | Erro: campo vazio (Nota 2).
+OK | Média 10, 10, 10 | Média 10.00 — Aprovado
+OK | Média 5.99, 5.99, 5.99 | Média 5.99 — Recuperação
+OK | Média 8, -1, 9 | Erro: Nota 2 fora da faixa de 0 a 10.
+OK | Média 8, 8, 11 | Erro: Nota 3 fora da faixa de 0 a 10.
+OK | Exercícios 1 a 3: resultados no console e na página.
+OK | Saudação  | Informe o nome.
+OK | Saudação Mariana | Olá, Mariana!
+OK | Temperatura 17 | Frio
+OK | Temperatura 18 | Agradável
+OK | Temperatura 27.9 | Agradável
+OK | Temperatura 28 | Quente
+OK | Temperatura  | Informe uma temperatura válida.
