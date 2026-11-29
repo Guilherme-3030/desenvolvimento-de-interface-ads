@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript — Aula 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><small>CEUB · Desenvolvimento de Interface</small><h1>JavaScript — Aula 1</h1></header>
+    <section id="cadastro"><h2>Laboratório 1 — Cadastro simples</h2>
+<p>Dados de exemplo registrados no console (F12).</p><div id="dadosUsuario" class="saida"></div></section>
+<section id="operacoes"><h2>Laboratório 2 — Calculadora de operações</h2>
+<label for="numero1">Primeiro número</label>
+<input id="numero1" type="number" step="any"><label for="numero2">Segundo número</label>
+<input id="numero2" type="number" step="any">
+<button id="btnCalcular" type="button">Calcular</button>
+<div class="saida" id="resultado" role="status" aria-live="polite">Os resultados aparecerão aqui.</div>
+</section>
+<section id="media"><h2>Laboratório 3 — Calculadora de média</h2>
+<label for="nota1">Nota 1</label>
+<input id="nota1" type="number" min="0" max="10" step="0.1">
+<label for="nota2">Nota 2</label>
+<input id="nota2" type="number" min="0" max="10" step="0.1">
+<label for="nota3">Nota 3</label>
+<input id="nota3" type="number" min="0" max="10" step="0.1">
+<button id="calcular" type="button">Calcular média</button>
+<div class="saida" id="resultadoMedia" role="status" aria-live="polite">Os resultados aparecerão aqui.</div>
+</section>
+<section><h2>Exercícios de fixação</h2><p>Os seis exercícios são executados no console ao abrir esta página. Pressione F12 e selecione Console.</p><div id="exerciciosSaida" class="saida"></div></section>
+  </main>
+  <script src="script.js"></script><script src="exercicios.js"></script>
+</body>
+</html>

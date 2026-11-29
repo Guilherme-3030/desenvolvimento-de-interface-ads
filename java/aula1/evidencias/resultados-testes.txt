@@ -1,0 +1,14 @@
+Testes automatizados executados em Chromium.
+As imagens são capturas reais das páginas após a interação.
+
+OK | Cadastro e exercícios de fixação renderizados.
+OK | Operações 20, 5 | Soma: 25; ; Subtração: 15; ; Multiplicação: 100; ; Divisão: 4
+OK | Operações , 5 | Preencha os dois números.
+OK | Operações 20, 0 | Soma: 20; ; Subtração: 20; ; Multiplicação: 0; ; Divisão: Não é possível dividir por zero.
+OK | Média 8, 7, 9 | Média: 8.00
+OK | Média 10, 10, 10 | Média: 10.00
+OK | Média 5, 5, 5 | Média: 5.00
+OK | Média 0, 0, 0 | Média: 0.00
+OK | Média 12, 8, 9 | Erro: as notas devem estar entre 0 e 10.
+OK | Média 8, -1, 9 | Erro: as notas devem estar entre 0 e 10.
+OK | Média , 8, 9 | Erro: preencha as três notas.
